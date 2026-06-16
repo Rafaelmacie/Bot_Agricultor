@@ -18,7 +18,7 @@ genai.configure(api_key=api_key)
 
 class LLMService:
     def __init__(self):
-        self.model_name = "gemini-1.5-flash"
+        self.model_name = "gemini-3.5-flash"
         self.model = genai.GenerativeModel(
             model_name=self.model_name, system_instruction=SYSTEM_PROMPT
         )
